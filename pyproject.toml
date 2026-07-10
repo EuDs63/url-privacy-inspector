@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "url-privacy-inspector"
+version = "0.1.0"
+description = "Offline URL query parameter privacy and tracking inspector"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "EuDs63" }]
+
+[project.scripts]
+url-privacy-inspector = "url_privacy_inspector:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
